@@ -861,8 +861,6 @@ return (
                             <input name="economico" value={form.economico || ''} onChange={handleFormChange} placeholder="Económico" style={{ padding: 8, borderRadius: 6, border: '1px solid #ccc' }} />
                             <label htmlFor="tarjeton">Tarjetón</label>
                             <input name="tarjeton" value={form.tarjeton || ''} onChange={handleFormChange} placeholder="Tarjetón" style={{ padding: 8, borderRadius: 6, border: '1px solid #ccc' }} />
-                            <label htmlFor="corridaInicial">Corrida Inicial</label>
-                            <input name="corridaInicial" value={form.corridaInicial || ''} onChange={handleFormChange} placeholder="Corrida Inicial" type="number" style={{ padding: 8, borderRadius: 6, border: '1px solid #ccc' }} />
                             <label htmlFor="horaProgramada">Salida Programada</label>
                             <input name="horaProgramada" value={form.horaProgramada || ''} onChange={handleFormChange} placeholder="Salida Programada" type="time" style={{ padding: 8, borderRadius: 6, border: '1px solid #ccc' }} />
                             <label htmlFor="horaSalida">Hora Salida</label>
